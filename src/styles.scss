@@ -1,1 +1,8 @@
 /* You can add global styles to this file, and also import other style files */
+/* Force remove default browser margins */
+body, html, app-root {
+  margin: 0 !important;
+  padding: 0 !important;
+  height: 100%;
+  width: 100%;
+}
